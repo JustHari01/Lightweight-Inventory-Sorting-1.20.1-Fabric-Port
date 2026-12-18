@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "lightweight-inventory-sorting",
+  "version": "1.1.2-unofficial.1",
+  "name": "Lightweight Inventory Sorting (UNOFFICIAL)",
+  "description": "Lightweight client-side inventory Sorting with no extra fluff",
+  "authors": [
+    "BorknBeans"
+  ],
+  "contact": {
+    "sources": "https://github.com/JustHari01/Lightweight-Inventory-Sorting-1.20.1-Fabric-Port",
+    "issues": "https://github.com/JustHari01/Lightweight-Inventory-Sorting-1.20.1-Fabric-Port/issues"
+  },
+  "license": "MIT",
+  "icon": "assets/lightweight-inventory-sorting/logo.png",
+  "environment": "client",
+  "entrypoints": {
+    "main": [
+      "borknbeans.lightweightinventorysorting.LightweightInventorySorting"
+    ],
+    "client": [
+      "borknbeans.lightweightinventorysorting.LightweightInventorySortingClient"
+    ],
+    "modmenu": [
+      "borknbeans.lightweightinventorysorting.config.ModMenu"
+    ]
+  },
+  "mixins": [
+    "lightweight-inventory-sorting.mixins.json",
+    {
+      "config": "lightweight-inventory-sorting.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "minecraft": "1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "modmenu": "*",
+    "cloth-config": "*"
+  }
+}
